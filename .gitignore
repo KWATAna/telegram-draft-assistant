@@ -1,0 +1,12 @@
+node_modules/
+.DS_Store
+.env
+*.log
+.runtime/
+
+.env.*
+!.env.example
+.draft-update-backups/
+*.zip
+*.pem
+*.key

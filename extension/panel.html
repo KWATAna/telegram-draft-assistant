@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Чернетки Telegram</title><link rel="stylesheet" href="panel.css">
+</head>
+<body>
+  <header><p class="eyebrow">TELEGRAM × CODEX</p><h1>Слова знаходяться.</h1>
+    <p class="muted">Чернетки для твоїх розмов. Ти вирішуєш, що надіслати.</p></header>
+  <section class="card">
+    <label for="token">Підключення до локального Codex</label>
+    <p class="muted small">Запусти <code>npm start</code> у проєкті та встав pairing token із термінала. Текст вибраних чатів передається Codex для генерації.</p>
+    <div class="row"><input id="token" type="password" autocomplete="off" placeholder="Pairing token"><button id="connect">Підключити</button></div>
+  </section>
+  <section class="card">
+    <div class="row spread"><strong id="mode">Спостереження вимкнене</strong><button id="toggle" class="secondary">Увімкнути</button></div>
+    <p class="muted small">Telegram Web A · одна відкрита вкладка на кожну людину · чат прокручений до кінця.</p>
+    <button id="watch" class="wide">＋ Додати поточний чат</button>
+    <button id="draft" class="secondary wide">Підготувати відповідь зараз / повторити</button>
+    <p class="muted small">Після додавання обробляються лише нові повідомлення. Кнопка вище створює чернетку для останнього вхідного тексту.</p>
+  </section>
+  <p id="notice" role="status" aria-live="polite"></p>
+  <main id="chats"></main>
+  <footer><p>Відповіді у стилі motivational interviewing. Чернетки можуть помилятися — перечитай перед надсиланням.</p>
+    <button id="clear" class="text-button">Очистити список і локальні чернетки</button></footer>
+  <script type="module" src="panel.js"></script>
+</body></html>

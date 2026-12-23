@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "minimum_chrome_version": "120",
+  "name": "Telegram Draft Assistant",
+  "version": "0.1.1",
+  "description": "Draft-only replies for explicitly selected Telegram Web A chats using local Codex.",
+  "permissions": ["storage", "sidePanel", "alarms"],
+  "host_permissions": ["https://web.telegram.org/a/*", "http://127.0.0.1/*"],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "action": { "default_title": "Telegram drafts" },
+  "side_panel": { "default_path": "panel.html" },
+  "content_scripts": [{
+    "matches": ["https://web.telegram.org/a/*"],
+    "js": ["adapter.js", "composer.js", "content.js"],
+    "run_at": "document_idle"
+  }]
+}
